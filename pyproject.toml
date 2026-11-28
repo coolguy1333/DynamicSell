@@ -8,15 +8,15 @@ dynamic = ["version"]
 description = "Dynamic pricing helper toolkit for shop plugins"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "PolyForm-Noncommercial-1.0.0" }
 authors = [
-  { name = "DynamicSell Contributors" }
+  { name = "Lawson Fingland", email = "lawsonfingland@gmail.com" }
 ]
 keywords = ["pricing", "dynamic", "shop", "economy", "plugin"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
-  "License :: OSI Approved :: MIT License",
+  "License :: Other/Proprietary License",
   "Operating System :: OS Independent"
 ]
 
