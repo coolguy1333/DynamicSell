@@ -23,8 +23,10 @@ pip install -e .
 From a tagged GitHub release artifact:
 
 ```bash
-pip install https://github.com/example/DynamicSell/releases/download/v0.1.1/dynamicsell-0.1.1-py3-none-any.whl
+pip install https://github.com/coolguy1333/DynamicSell/releases/download/vX.Y.Z/dynamicsell-X.Y.Z-py3-none-any.whl
 ```
+
+Replace `X.Y.Z` with a version from the [Releases page](https://github.com/coolguy1333/DynamicSell/releases), or download the wheel there and check it with `sha256sum -c checksums.txt`.
 
 ## Quick usage
 

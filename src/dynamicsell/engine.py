@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass
 
 
@@ -36,6 +37,14 @@ def calculate_price(inputs: PriceInputs) -> PriceResult:
     Higher stock than target decreases prices, while lower stock increases prices.
     """
 
+    # NaN compares false with everything and inf overflows the math, so either would slip past the
+    # range checks below and come out as a nonsense price.
+    for name in ("base_price", "stock", "target_stock", "elasticity", "min_multiplier", "max_multiplier"):
+        value = getattr(inputs, name)
+        if isinstance(value, bool) or not isinstance(value, (int, float)):
+            raise ValueError(f"{name} must be a number")
+        if not math.isfinite(value):
+            raise ValueError(f"{name} must be a finite number (not NaN or infinity)")
     if inputs.base_price <= 0:
         raise ValueError("base_price must be > 0")
     if inputs.stock < 0 or inputs.target_stock <= 0:
@@ -49,5 +58,7 @@ def calculate_price(inputs: PriceInputs) -> PriceResult:
     multiplier = 1 + (pressure * inputs.elasticity)
     multiplier = _clamp(multiplier, inputs.min_multiplier, inputs.max_multiplier)
     price = round(inputs.base_price * multiplier, 2)
+    if not math.isfinite(price):
+        raise ValueError("base_price is too large to price")
 
     return PriceResult(price=price, multiplier=multiplier, pressure=pressure)
