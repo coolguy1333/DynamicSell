@@ -21,10 +21,10 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/example/DynamicSell"
-Documentation = "https://github.com/example/DynamicSell/tree/main/docs"
-Repository = "https://github.com/example/DynamicSell"
-Issues = "https://github.com/example/DynamicSell/issues"
+Homepage = "https://github.com/coolguy1333/DynamicSell"
+Documentation = "https://github.com/coolguy1333/DynamicSell/tree/main/docs"
+Repository = "https://github.com/coolguy1333/DynamicSell"
+Issues = "https://github.com/coolguy1333/DynamicSell/issues"
 
 [project.scripts]
 dynamicsell = "dynamicsell.cli:main"
