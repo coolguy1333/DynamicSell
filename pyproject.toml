@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dynamicsell"
-version = "1.0.0"
+version = "1.0.1"
 description = "Dynamic pricing helper toolkit for shop plugins"
 readme = "README.md"
 requires-python = ">=3.10"
