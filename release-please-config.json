@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "740cac81b4dc2c8d4b5667101528c50db1d59e36",
+  "include-component-in-tag": false,
+  "include-v-in-tag": true,
+  "packages": {
+    ".": {
+      "release-type": "python",
+      "package-name": "dynamicsell",
+      "changelog-path": "CHANGELOG.md"
+    }
+  }
+}

@@ -6,7 +6,7 @@ DynamicSell is an addon-oriented dynamic pricing toolkit that can be embedded in
 
 - Deterministic pricing engine based on stock pressure.
 - Python package + CLI for simulation and balancing.
-- Semantic versioning with a single source-of-truth version file.
+- Semantic versioning with one version source (`pyproject.toml`), released automatically.
 - GitHub release artifacts (wheel + source tarball + checksums).
 - Unit tests and CI workflow.
 
@@ -44,17 +44,17 @@ price=128.0 multiplier=1.280 pressure=0.700
 
 - `src/dynamicsell/engine.py` - core pricing logic.
 - `src/dynamicsell/cli.py` - command-line interface.
-- `src/dynamicsell/_version.py` - package version source of truth.
 - `tests/` - automated tests.
 - `docs/overview.md` - concept docs.
 - `docs/releasing.md` - release process.
 
-## Release process
+## Releases
 
-1. Update `src/dynamicsell/_version.py` and `CHANGELOG.md`.
-2. Commit changes and create tag (example: `v0.1.1`).
-3. Push branch and tag to GitHub.
-4. The `Release` workflow builds artifacts and publishes a GitHub release.
+Versions (`vMAJOR.MINOR.PATCH`, kept in `pyproject.toml`) and `CHANGELOG.md` are made automatically by [release-please](https://github.com/googleapis/release-please):
+
+- Start every commit message and PR title with `fix:` (patch) or `feat:` (minor); use `feat!:` for a breaking change. Other types (`docs:`, `chore:`, `ci:`, `test:`...) don't make a release.
+- Merge PRs with a **merge commit** (not squash), so every commit is counted.
+- release-please keeps one open release PR with the next version and changelog. Merge it to ship: that updates `pyproject.toml`, tags `vX.Y.Z`, publishes the GitHub release with the wheel, source tarball and `checksums.txt`, and uploads to PyPI when the `PYPI_API_TOKEN` secret is set.
 
 See `docs/releasing.md` for details.
 
