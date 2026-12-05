@@ -1,8 +1,11 @@
 version: 2
 updates:
-  - package-ecosystem: "github-actions"
-    directory: "/"
+  - package-ecosystem: github-actions
+    directory: /
     schedule:
-      interval: "weekly"
+      interval: monthly
     commit-message:
-      prefix: "ci"  # conventional-commit titles so the PR-title and commitlint checks pass
+      prefix: ci
+    groups:
+      github-actions:
+        patterns: ["*"]
