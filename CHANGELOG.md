@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.2](https://github.com/coolguy1333/DynamicSell/compare/v1.0.1...v1.0.2) (2026-12-05)
+
+
+### Bug Fixes
+
+* reject stock values too big for a float with a clear error ([5a19f76](https://github.com/coolguy1333/DynamicSell/commit/5a19f760095b4596ef4846dea0c10bdd345a6ffe))
+* review fixes (huge stock traceback, workflow hardening) ([36f9879](https://github.com/coolguy1333/DynamicSell/commit/36f987922b67b2329512574c86bfba7294d3b80c))
+
+
+### Documentation
+
+* note in CLAUDE.md that CI runs on the homelab runner ([3ee8ea0](https://github.com/coolguy1333/DynamicSell/commit/3ee8ea0c7eb5a2c77b25a7cf4093ed2e0a1840c6))
+* note in CLAUDE.md that CI runs on the homelab runner ([56cb4ef](https://github.com/coolguy1333/DynamicSell/commit/56cb4ef26fa2bb0b429a7fe014d3d0413995f0bb))
+
 ## [1.0.1](https://github.com/coolguy1333/DynamicSell/compare/v1.0.0...v1.0.1) (2026-11-30)
 
 
