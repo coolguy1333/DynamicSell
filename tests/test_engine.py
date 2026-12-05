@@ -48,6 +48,25 @@ def test_engine_rejects_non_numbers_and_overflow() -> None:
         calculate_price(PriceInputs(base_price=1e308, stock=0, target_stock=100, elasticity=2))
 
 
+
+@pytest.mark.parametrize("field", ["base_price", "stock", "target_stock"])
+def test_engine_rejects_ints_too_big_for_a_float(field: str) -> None:
+    values = dict(base_price=10, stock=10, target_stock=100)
+    values[field] = 10**400
+    with pytest.raises(ValueError, match=f"{field} is too large"):
+        calculate_price(PriceInputs(**values))
+
+
+@pytest.mark.parametrize("args", [["10", "1" + "0" * 400, "100"], ["10", "10", "1" + "0" * 400]])
+def test_cli_huge_stock_is_a_message_not_a_traceback(args: list[str], capsys: pytest.CaptureFixture[str]) -> None:
+    with pytest.raises(SystemExit) as exc:
+        main(args)
+    assert exc.value.code == 2
+    err = capsys.readouterr().err
+    assert "is too large" in err
+    assert "Traceback" not in err
+
+
 @pytest.mark.parametrize("args", [
     ["nan", "10", "100"],
     ["inf", "10", "100"],

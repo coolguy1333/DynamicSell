@@ -43,7 +43,11 @@ def calculate_price(inputs: PriceInputs) -> PriceResult:
         value = getattr(inputs, name)
         if isinstance(value, bool) or not isinstance(value, (int, float)):
             raise ValueError(f"{name} must be a number")
-        if not math.isfinite(value):
+        try:
+            finite = math.isfinite(value)
+        except OverflowError:  # an int too big to fit in a float (e.g. 10**400)
+            raise ValueError(f"{name} is too large") from None
+        if not finite:
             raise ValueError(f"{name} must be a finite number (not NaN or infinity)")
     if inputs.base_price <= 0:
         raise ValueError("base_price must be > 0")
