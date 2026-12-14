@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.3](https://github.com/coolguy1333/DynamicSell/compare/v1.0.2...v1.0.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* replace personal email with routing address ([137393b](https://github.com/coolguy1333/DynamicSell/commit/137393ba9ac1c8d40e0fb9fb2521cf9e4f806f9f))
+* replace personal email with routing address ([34d3ae4](https://github.com/coolguy1333/DynamicSell/commit/34d3ae48d9744845f18ab95e266280c275483807))
+
 ## [1.0.2](https://github.com/coolguy1333/DynamicSell/compare/v1.0.1...v1.0.2) (2026-12-05)
 
 
