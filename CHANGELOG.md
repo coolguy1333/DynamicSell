@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.4](https://github.com/coolguy1333/DynamicSell/compare/v1.0.3...v1.0.4) (2026-12-15)
+
+
+### Bug Fixes
+
+* remove owner-specific setup details ([e515b82](https://github.com/coolguy1333/DynamicSell/commit/e515b821e41e471e749ed4f5f91745f56a6f4306))
+* remove owner-specific setup details ([55e5eb8](https://github.com/coolguy1333/DynamicSell/commit/55e5eb8ef773792749cfd0391a9a50c02ee35db0))
+
 ## [1.0.3](https://github.com/coolguy1333/DynamicSell/compare/v1.0.2...v1.0.3) (2026-12-14)
 
 
