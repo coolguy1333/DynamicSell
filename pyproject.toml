@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "PolyForm-Noncommercial-1.0.0" }
 authors = [
-  { name = "Lawson Fingland", email = "code@webmgr.dev" }
+  { name = "coolguy1333", email = "code@webmgr.dev" }
 ]
 keywords = ["pricing", "dynamic", "shop", "economy", "plugin"]
 classifiers = [
